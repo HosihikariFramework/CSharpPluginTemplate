@@ -43,7 +43,7 @@ For the self-hosted carriers, `sk add hosihikari-hosting-selfhosted` selects Win
 - `hosihikari.json` — `loader: csharp`, depends on `hosihikari` and `hosihikari-csharp`. The packer
   writes the LeviLamina `manifest.json` envelope from it; that file is an output, not a source.
 - `main.cs` — a public parameterless type implementing `IPlugin`. It also demonstrates two
-  file-based directives: `#:package System.IO.Hashing@10.0.13` and `#:include parts/helper.cs`.
+  file-based directives: `#:package System.IO.Hashing@10.0.15` and `#:include parts/helper.cs`.
 - `parts/helper.cs` — compiled with `main.cs` through `#:include`.
 - `pack.ps1` / `pack.sh` — run the framework packer; `dist/MyCSharpPlugin/` is the installable package.
 - `MyCSharpPlugin.conf` — package defaults.

@@ -38,7 +38,7 @@
 
 - `hosihikari.json` —— `loader: csharp`，依赖 `hosihikari` 与 `hosihikari-csharp`；父级的 `manifest.json` 信封由打包器生成，是产物。
 - `main.cs` —— 实现 `IPlugin` 的公开无参类型，同时演示两个 file-based 指令：
-  `#:package System.IO.Hashing@10.0.13` 与 `#:include parts/helper.cs`。
+  `#:package System.IO.Hashing@10.0.15` 与 `#:include parts/helper.cs`。
 - `parts/helper.cs` —— 通过 `#:include` 与 `main.cs` 一起编译。
 - `pack.ps1` / `pack.sh` —— 调用框架打包器；`dist/MyCSharpPlugin/` 是可安装的插件包。
 - `MyCSharpPlugin.conf` —— 包内默认配置。
